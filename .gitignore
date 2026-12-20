@@ -1,0 +1,12 @@
+/target/
+*.exe
+*.pdb
+.env*
+.vscode/
+.idea/
+*.log
+native.json
+/setup.nsi
+/engine.exe
+/examples/setup.rs
+/assets/choice*.bmp

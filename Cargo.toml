@@ -1,0 +1,20 @@
+[package]
+name = "color"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+serde = { version="1",features=["derive"] }
+tao = "0.34"
+windows-sys = {version="0.60", features=["Win32_UI_WindowsAndMessaging","Win32_UI_Input_KeyboardAndMouse","Win32_Graphics_Gdi","Win32_System_LibraryLoader","Win32_Graphics_Dwm","Win32_UI_HiDpi","Win32_UI_Shell","Win32_UI_Controls","Win32_Media_Audio","Win32_System_DataExchange","Win32_System_Memory"]}
+serde_json="1"
+winreg="0.55"
+[profile.release]
+strip=true
+opt-level="s"
+
+[build-dependencies]
+winres='0.1'
+
+
+
